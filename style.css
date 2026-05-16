@@ -1,0 +1,185 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+    padding: 18px 0;
+    align-items: center;
+    background-image: linear-gradient(to right,rgb(7, 7, 90),rgb(12, 10, 10));
+
+}
+nav ul li{
+    list-style-type: none;
+    font-size: 18px;
+    font-family: "Lora", serif;
+}
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+   font-family: "Lobster Two", sans-serif;
+}
+.hero{
+    background-image:linear-gradient(to right,rgb(91, 184, 184),rgb(207, 136, 235));
+     font-family: "Lora", serif;
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    align-items: center;
+}
+.hero-left .one{
+    font-size:40px;
+    font-weight: bold;
+    color: rgb(5, 5, 114);
+}
+.hero-left .two{
+    font-size: 25px;
+}
+.hero-left{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.bold{
+ font-weight: bold;
+}
+.image{
+    width: 600px;
+    
+    border-radius: 15px;
+}
+
+
+.btn{
+    background-color:rgb(16, 16, 92);
+    border: 2px solid rgb(16, 16, 92);
+    margin: 5px;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-weight: bolder;
+    transition: all 0.5s ease;
+}
+.button-container{
+    padding-top: 20px;
+}
+.projects{
+    display: flex;
+    align-items: center;
+    padding: 20px 100px;
+    border-top: 2px solid rgba(177, 41, 168, 0.185);
+     font-family: "Lora", serif;
+    background-image: linear-gradient(to right,rgb(148, 148, 158) ,rgb(102, 199, 158));
+}
+.img-project{
+    width: 40vw;
+    padding: 30px;
+    border-radius: 50px;
+
+}
+ .row-reverse{
+    flex-direction: row-reverse;
+}
+.project-info{
+    display:flex;
+    flex-direction: column;
+    padding: 30px;
+ 
+
+}
+.bb{
+    margin: 0;
+}
+.text{
+    font-size: 20px;
+    font-weight: bold;
+    padding-bottom: 10px;
+}
+.project-info p{
+  padding: 12px 0;
+}
+.cc{
+    margin-top: 10px;
+}
+footer{
+    background-color: rgb(5, 5, 31);
+    padding: 20px ;
+    font-size: 14px;
+    color: white;
+    text-align: center;
+     font-family: "Lora", serif;
+}
+.btn:hover{
+    background-color: rgb(43, 43, 143);
+
+}
+@media screen and (max-width:1136px){
+    nav{
+    flex-direction: column;
+       gap: 12px;
+       align-items: center
+    }
+    .hero{
+        flex-direction: column-reverse;
+        gap: 20px;
+        align-items: center;
+        height: 100vh;
+    
+     }
+     .hero-left{
+        align-items:center;
+     }
+     .projects{
+        padding: 0;
+     }
+}
+@media screen and (max-width:497px){
+    .hero-left .one{
+        font-size: 50px;
+        text-align: center;
+    }
+    .hero-left .two{
+        font-size: 25px;
+        text-align: center;
+    }
+    .image{
+        width: 250px;
+        height: 200px;
+    }
+    .project-info{
+        padding-left: 10px;
+        font-size: 12px;
+    }
+    .row-reverse .project-info{
+        padding-left: 20px;
+        padding-right: 0;
+    }
+    .project-info .text{
+        padding-bottom: 0;
+    }
+}
+@media screen and (min-width:388px) and (max-width:430px){
+    .hero{
+        height: 60vh;
+    }
+}
+@media screen and(max-width:640px){
+    .image{
+        width:400px;
+    }
+}
+@media screen and  ( max-width: 540px){
+    .image{
+        width: 80vw;
+    }
+}
+    
